@@ -1,0 +1,44 @@
+# python-dotenv==1.0.1 # For reading environment variables stored in .env file
+# langchain==0.2.2
+# langchain-community==0.2.3
+# langchain-openai==0.1.8 # For embeddings
+# unstructured==0.14.4 # Document loading
+# # onnxruntime==1.17.1 # chromadb dependency: on Mac use `conda install onnxruntime -c conda-forge`
+# # For Windows users, install Microsoft Visual C++ Build Tools first
+# # install onnxruntime before installing `chromadb`
+# chromadb==0.5.0 # Vector storage
+# openai==1.31.1 # For embeddings
+# tiktoken==0.7.0  # For embeddings 
+
+# install markdown depenendies with: `pip install "unstructured[md]"` after install the requirements file. Leave this line commented out. 
+
+# Environment variable management
+python-dotenv==1.0.1
+
+# LangChain core packages (aligned to 0.2.11 for compatibility + evaluation support)
+langchain==0.2.11
+langchain-community==0.2.11
+langchain-core==0.2.11
+langchain-openai==0.1.8  # For embeddings
+
+# Document loading
+unstructured==0.14.4
+
+# Vector storage
+chromadb==0.5.0
+
+# Embedding + tokenization
+openai==1.31.1
+tiktoken==0.7.0
+
+# Install evaluation extras
+# Run this after pip installing requirements:
+# pip install "langchain[evaluation]"
+
+# Optional: markdown support for unstructured
+# pip install "unstructured[md]"
+
+# onnxruntime notes:
+# - Mac:     conda install onnxruntime -c conda-forge
+# - Windows: install Microsoft Visual C++ Build Tools first, then:
+#            pip install onnxruntime
